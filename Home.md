@@ -6,7 +6,7 @@
 
 ***
 
-|<img src="https://avatars.githubusercontent.com/u/60375625?v=4" height="200px">|<img src="https://avatars.githubusercontent.com/u/95581982?v=4" height="200px">|<img src="https://avatars.githubusercontent.com/u/128448666?v=4" height="200px">|<img src="https://avatars.githubusercontent.com/u/73267589?v=4" height="200px">|<img src="https://avatars.githubusercontent.com/u/127756075?v=4" height="200px">|
+|<img src="https://avatars.githubusercontent.com/u/60375625?v=4" height="150px">|<img src="https://avatars.githubusercontent.com/u/95581982?v=4" height="150px">|<img src="https://avatars.githubusercontent.com/u/128448666?v=4" height="150px">|<img src="https://avatars.githubusercontent.com/u/73267589?v=4" height="150px">|<img src="https://avatars.githubusercontent.com/u/127756075?v=4" height="150px">|
 |-----------|---------------|---------------|---------------|---------------|
 | Ehsanul Karim  | Ankon Chowdhury | Afiat Khan Tahsin | Habibur Rahman | Mashhura Mashfi |
 | Roll: 1907039 | Roll: 1907048 | Roll: 1907047 | Roll: 1907036 | Roll: 1907040 |
