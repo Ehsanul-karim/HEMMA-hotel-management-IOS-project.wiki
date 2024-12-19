@@ -31,13 +31,14 @@ The iOS Hotel Booking App, HEMAA, simplifies the hotel booking process for touri
 1. **Search System:** Find hotels based on price, ratings, and user preferences.
 1. **Logout:** End session securely after usage.
 ##  &#x2B50; System Design
-
+### Methodology:
 * **Authentication:** Secure user management using Firebase Authentication.
 * **Hotel API Integration:** Fetch data via the RAPID API using a dedicated API Manager class.
 * **Database Management:** Store user information and bookings in Firebase Real-time Database.
 * **Booking Logic:** Handle user inputs for check-in/out dates, room selection, and fare calculation.
 * **Models:** Create user, hotel, and booking models for efficient data management.
-**Class Diagram:**
+
+### Class Diagram:
 Visual representation of encapsulation and associations for app components.
 ## &#x2B50; Tools and Technologies
 * Programming Language: Swift
