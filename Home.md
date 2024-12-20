@@ -46,6 +46,10 @@ The iOS Hotel Booking App, HEMAA, simplifies the hotel booking process for touri
 
 ## &#x2B50; Pages
 
+[Class Diagram](https://github.com/Ehsanul-karim/HEMMA-hotel-management-IOS-project/wiki/Class-Diagram)
+[Flow Diagram](https://github.com/Ehsanul-karim/HEMMA-hotel-management-IOS-project/wiki/Flow-Diagram)
+[Project Demonstration](https://github.com/Ehsanul-karim/HEMMA-hotel-management-IOS-project/wiki/Project-Demonstration)
+
 ## &#x2B50; Conclusion and Future Work
 
 ###  Current Achievements:
