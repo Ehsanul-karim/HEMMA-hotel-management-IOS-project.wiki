@@ -1,4 +1,4 @@
-# Attached are screenshots of the app showcasing the following features:
+Attached are screenshots of the app showcasing the following features:
 
 ## Landing Page, Sign in page and Sign Up page: 
 
